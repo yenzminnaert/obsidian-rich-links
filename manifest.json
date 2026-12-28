@@ -1,10 +1,10 @@
 {
-	"id": "obsidian-rich-links",
-	"name": "Rich Links",
-	"version": "1.2.0",
-	"minAppVersion": "0.9.12",
-	"description": "Rich Links plugin for Obsidian.",
-	"author": "Asad Dhamani",
-	"authorUrl": "https://www.asad.pw",
-	"isDesktopOnly": false
+  "id": "rich-links",
+  "name": "Link Preview Cards",
+  "version": "0.0.1",
+  "minAppVersion": "1.4.0",
+  "description": "Turn a selected URL into a rich link card (title, description, image) using Open Graph metadata.",
+  "author": "Yenz Minnaert",
+  "authorUrl": "https://github.com/yenzminnaert",
+  "isDesktopOnly": false
 }

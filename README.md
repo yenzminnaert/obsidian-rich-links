@@ -1,6 +1,6 @@
-## Obsidian Rich Links Plugin
+## Link Preview Cards
 
-This is a Rich Links plugin for Obsidian that allows you to convert URLs in your notes to rich link previews like you're used to with Notion.
+This Obsidian plugin turns selected URLs into rich link cards (title, description, image) similar to link previews in other apps.
 
 <img width="826" alt="Screenshot 2021-07-22 at 3 38 02 PM" src="https://user-images.githubusercontent.com/4560482/126623044-046aaa58-a88b-4152-92ed-a681fc72b043.png">
 
@@ -10,7 +10,7 @@ This is a Rich Links plugin for Obsidian that allows you to convert URLs in your
 * Enter a link
 * Select the link
 * Open the Command Palette
-* Select **Create Rich Links**
+* Select **Create link preview card**
 
 
 NOTE: This is an early release created mainly as a proof of concept. If you find any issues, [please let me know](https://github.com/dhamaniasad/obsidian-rich-links/issues).
